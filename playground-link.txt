@@ -1,0 +1,1 @@
+https://play.rust-lang.org/?version=stable&mode=debug&edition=2024&gist=3c036d23a55021773afbd19fcf4747c0
